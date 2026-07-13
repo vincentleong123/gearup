@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GearUp Malaysia — Camera Reviews & Creator ROI</title>
+    <meta name="description" content="Compare camera gear, drones, action cams & mobile photography equipment. See real creator earnings and ROI in Ringgit Malaysia." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="nav-inner container">
+        <a href="/" class="nav-logo">📸 GearUp <span class="nav-logo-sub">MY</span></a>
+        <div class="nav-links">
+          <a href="#compare" class="nav-link">Compare</a>
+          <a href="#creators" class="nav-link">Creators</a>
+          <a href="#calculator" class="nav-link">ROI Calc</a>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-bg"></div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-badge">Malaysia Edition 🇲🇾</span>
+          <h1 class="hero-title">Does your gear <span class="gradient-text">pay for itself</span>?</h1>
+          <p class="hero-sub">Compare cameras, drones & mobile gear by real creator earnings. See ROI in Ringgit — not specs nobody reads.</p>
+          <div class="hero-cta">
+            <a href="#compare" class="btn btn-primary">Browse Gear</a>
+            <a href="#calculator" class="btn btn-outline">Calculate ROI</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><span class="hero-stat-num">10</span><span class="hero-stat-label">Gear Reviewed</span></div>
+            <div class="hero-stat"><span class="hero-stat-num">5</span><span class="hero-stat-label">Creators Tracked</span></div>
+            <div class="hero-stat"><span class="hero-stat-num">RM0</span><span class="hero-stat-label">Minimum to Start</span></div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="compare" class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Gear <span class="gradient-text">Comparison</span></h2>
+            <p class="section-desc">Filter by category, sort by ROI score. Green = fast payback, yellow = solid, red = heavy investment.</p>
+            <div class="filter-bar" id="filterBar">
+              <button class="filter-btn active" data-category="all">All</button>
+              <button class="filter-btn" data-category="camera">Cameras</button>
+              <button class="filter-btn" data-category="mobile">Mobile</button>
+              <button class="filter-btn" data-category="drone">Drones</button>
+              <button class="filter-btn" data-category="action">Action / 360°</button>
+            </div>
+          </div>
+          <div class="gear-grid" id="gearGrid"></div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="creators">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Real Creators. <span class="gradient-text">Real Earnings</span>.</h2>
+            <p class="section-desc">Malaysian creators who turned their gear into income. Gear cost, monthly earnings, and how fast they broke even.</p>
+          </div>
+          <div class="creators-grid" id="creatorsGrid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="calculator">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">ROI <span class="gradient-text">Calculator</span></h2>
+            <p class="section-desc">Quickly see how many gigs it takes to break even on any gear purchase.</p>
+          </div>
+          <div class="calc-card">
+            <div class="calc-form">
+              <div class="calc-field">
+                <label>Gear Price (RM)</label>
+                <input type="number" id="calcPrice" value="5000" min="0" step="100">
+              </div>
+              <div class="calc-field">
+                <label>Your Rate Per Gig (RM)</label>
+                <input type="number" id="calcRate" value="800" min="0" step="50">
+              </div>
+              <div class="calc-field">
+                <label>Gigs Per Month</label>
+                <input type="number" id="calcGigs" value="4" min="1" step="1">
+              </div>
+              <button class="btn btn-primary calc-btn" id="calcBtn">Calculate</button>
+            </div>
+            <div class="calc-result" id="calcResult">
+              <div class="calc-result-main">
+                <span class="calc-months" id="calcMonths">6.3</span>
+                <span class="calc-months-label">months to breakeven</span>
+              </div>
+              <div class="calc-detail">
+                <span>Revenue per month: <strong id="calcMonthlyRev">RM 3,200</strong></span>
+                <span>Breakeven revenue: <strong id="calcBreakEven">RM 5,000</strong></span>
+                <span>Annual potential: <strong id="calcAnnual">RM 38,400</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt section-sm">
+        <div class="container">
+          <div class="testimonials" id="testimonials"></div>
+        </div>
+      </section>
+
+      <section class="section cta-section">
+        <div class="container">
+          <div class="cta-card">
+            <h2 class="cta-title">Ready to <span class="gradient-text">level up</span>?</h2>
+            <p class="cta-text">The best camera is the one that pays for itself. Pick your gear, start creating, and track your ROI.</p>
+            <a href="#compare" class="btn btn-primary btn-lg">Start Comparing →</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-inner">
+          <div class="footer-brand">📸 GearUp <span class="footer-brand-sub">MY</span></div>
+          <p class="footer-text">Real gear reviews for Malaysian creators. Prices in Ringgit Malaysia. Earnings based on creator estimates.</p>
+          <p class="footer-text footer-small">© 2026 GearUp Malaysia. Not affiliated with any brand. Specs may vary.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
